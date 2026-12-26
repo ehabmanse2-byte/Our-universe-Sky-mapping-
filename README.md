@@ -63,7 +63,7 @@ jupyter notebook
   month        = dec,
   publisher    = {Zenodo},
   doi          = {[INSERT_SIM_SUITE_ZENODO_DOI]},
-  url          = https://github.com/ehabmanse2-byte/Our-universe-Sky-mapping-/edit/main/README.md
+  url          = {[https://github.com/ehabmanse2-byte/Our-universe-Sky-mapping-/edit/main/README.md]}
 }
 ```
 
