@@ -16,8 +16,6 @@ This repository archives the four self-adapting Robbins–Monro Bayesian Markov 
 
 ## Repository Contents
 
-| # | Notebook File | Dataset / Benchmark | Core Outputs Reported in Paper V | Colab |
-| :-: | :--- | :--- | :--- | :--- |
 1. `Sim1_Cosmicflows4_Redshift_Tomography_MCMC.ipynb` — 55,562 galaxies (`0.002 < z < 0.15`), base rate `67.7916 ± 0.0373`, flow `375.678 ± 11.519 km/s`, shift `1.22%`. [Colab 1]([https://google.com](https://colab.research.google.com/drive/1UgUxoAHIBytKwvks4xjTjEM6l3op_mhq)
 2. `Sim2_NVSS_Faraday_CrossValidation_MCMC.ipynb` — 28,133 radio sources (`|b| > 20°`), chiral coupling `-1.5299 ± 0.0327`, shear `+45.2347 ± 0.6044`. [Colab 2]([https://google.com](https://colab.research.google.com/drive/14ITXUQFx6HyD5dFw9lgEBKp7ccYbUE0P)
 3. `Sim3_OuterWall_JWST_Tomography_MCMC.ipynb` — 13 sky bands (`3.15–150 GHz`) and 7 early galaxies (`z = 9.11–14.32`), wall cutoff `37.3104 ± 10.2219 GHz`, radius `5356.4 Mpc`. [Colab 3]([https://google.com](https://colab.research.google.com/drive/1gmXYbuFOPbdnCvhOIlUyPoV3TOH-vBDz)
@@ -30,7 +28,7 @@ Upload each `.ipynb` file to Google Colab (or open its link from the table above
 
 ### Option 2: Local Jupyter Environment
 ```bash
-git clone [[INSERT_GITHUB_REPOSITORY_URL](https://github.com/ehabmanse2-byte/Our-universe-Sky-mapping-/edit/main/README.md)]
+git clone (https://github.com/ehabmanse2-byte/Our-universe-Sky-mapping-/edit/main/README.md)]
 cd [Our-universe-Sky-mapping-]
 pip install numpy scipy matplotlib astropy astroquery jupyter
 jupyter notebook
@@ -65,7 +63,7 @@ jupyter notebook
   month        = dec,
   publisher    = {Zenodo},
   doi          = {[INSERT_SIM_SUITE_ZENODO_DOI]},
-  url          = {[[INSERT_GITHUB_REPOSITORY_URL](https://github.com/ehabmanse2-byte/Our-universe-Sky-mapping-/edit/main/README.md)]}
+  url          = (https://github.com/ehabmanse2-byte/Our-universe-Sky-mapping-/edit/main/README.md)]}
 }
 ```
 
