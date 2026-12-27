@@ -28,7 +28,7 @@ Upload each `.ipynb` file to Google Colab (or open its link from the table above
 
 ### Option 2: Local Jupyter Environment
 ```bash
-git clone (https://github.com/ehabmanse2-byte/Our-universe-Sky-mapping-/edit/main/README.md)
+git clone {[https://github.com/ehabmanse2-byte/Our-universe-Sky-mapping-/edit/main/README.md]}
 cd [Our-universe-Sky-mapping-]
 pip install numpy scipy matplotlib astropy astroquery jupyter
 jupyter notebook
