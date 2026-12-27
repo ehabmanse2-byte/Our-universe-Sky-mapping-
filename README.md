@@ -3,6 +3,7 @@
 [![License: MIT](https://shields.io)](LICENSE)
 [![ORCID](https://shields.io)](https://orcid.org)
 [![Zenodo DOI](https://shields.io)](https://zenodo.org)
+[![DOI](https://zenodo.org/badge/github/1513074477.svg)](https://doi.org/10.5281/zenodo.25672530)
 
 Standalone, cloud-executable Python / Jupyter simulation notebooks supporting the fifth preprint study in the **Unified Quantum Superfluid** series:
 
@@ -60,9 +61,9 @@ jupyter notebook
   author       = {Manse, Ehab Mohamed Abdel Gwad},
   title        = {All-Sky 3D Cosmic Redshift-Current Tomography: Simulation Suite (Paper V)},
   year         = {2026},
-  month        = dec,
+  month        = December,
   publisher    = {Zenodo},
-  doi          = {[INSERT_SIM_SUITE_ZENODO_DOI]},
+  doi          = {[10.5281/zenodo.25672531]},
   url          = {[https://github.com/ehabmanse2-byte/Our-universe-Sky-mapping-/edit/main/README.md]}
 }
 ```
